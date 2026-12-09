@@ -1,58 +1,89 @@
-# Jonnala Yogendra Naga Satya Dutt
+<div align="center">
 
-### Front-End Developer · Hyderabad.
+<img src="assets/yogendra.jpg" alt="Portrait of Jonnala Yogendra" width="150" />
 
-I’m a front-end developer and Computer Science graduate who enjoys building responsive, easy-to-use web experiences. I work with HTML, CSS, JavaScript, and Python, and I’m looking for an entry-level opportunity to contribute, learn, and grow with a team.
+# Hi 👋, I'm Jonnala Yogendra Naga Satya Dutt
 
-[Portfolio](https://portifolio-jlkz.netlify.app/) · [GitHub](https://github.com/yogendra-builds) · [LinkedIn](https://www.linkedin.com/in/yogendra-jonnala-22075428a/) · [Email](mailto:yogendrajonnala@gmail.com)
+### Front-End Developer from Andhra Pradesh, India
+
+🎓 B.Tech in Computer Science and Engineering · KL University · 9.1 CGPA
+
+[Portfolio](https://portifolio-jlkz.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/yogendra-jonnala-22075428a/) · [Email](mailto:yogendrajonnala@gmail.com)
+
+</div>
 
 ---
 
-## About Me
+## 🙋 About Me
 
-- Bachelor of Technology in Computer Science and Engineering from **KL University**
-- Interested in responsive web design, user-friendly interfaces, and practical web applications
-- Currently seeking an **entry-level Front-End Developer** role
+- Computer Science graduate with a foundation in front-end development
+- I build responsive, user-friendly interfaces with HTML, CSS, and JavaScript
+- I enjoy making practical web experiences interactive with search, filters, and shopping carts
+- Currently seeking an entry-level Front-End Developer opportunity
 
-## Skills
+## 🛠️ Tech Stack
 
-**Languages:** HTML5, CSS3, JavaScript, Python  
-**Front-end:** Responsive design, webpage layouts, forms, DOM, browser APIs  
-**Tools:** Visual Studio Code, browser developer tools  
-**Concepts:** LocalStorage, API integration, debugging, object-oriented programming
+**Languages & Web**
 
-## Featured Projects
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-### Online Bookstore
+**Front-End**
 
-A responsive storefront for browsing books, searching and filtering titles, and managing a shopping cart.
+- Responsive design · DOM · Browser APIs · Forms · LocalStorage
 
-**Built with:** HTML5, CSS3, JavaScript, LocalStorage
+**Tools**
 
-### Foodie — Online Food Ordering
+<p>
+  <img alt="Visual Studio Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
-A responsive food ordering experience for browsing menu categories, searching dishes, viewing prices, and managing a cart.
+## 🚀 Featured Projects
 
-**Built with:** HTML5, CSS3, JavaScript, LocalStorage
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 Online Bookstore</h3>
+      <p>A responsive storefront for browsing books, exploring categories, searching and filtering titles, and managing a shopping cart.</p>
+      <p><b>Tech:</b> HTML5 · CSS3 · JavaScript · LocalStorage</p>
+      <a href="https://portifolio-jlkz.netlify.app/#projects">See project overview →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ Foodie — Online Ordering</h3>
+      <p>A responsive food ordering experience for browsing menu categories, searching dishes, viewing prices, and managing a cart.</p>
+      <p><b>Tech:</b> HTML5 · CSS3 · JavaScript · LocalStorage</p>
+      <a href="https://portifolio-jlkz.netlify.app/#projects">See project overview →</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>A responsive portfolio site featuring my skills, selected work, résumé, and contact information.</p>
+      <p><b>Tech:</b> HTML · CSS · JavaScript</p>
+      <a href="https://portifolio-jlkz.netlify.app/">Live website</a> ·
+      <a href="https://github.com/yogendra-builds/portifolio">Source code</a>
+    </td>
+  </tr>
+</table>
 
-## Certifications & Training
+## 📜 Certifications & Training
 
-- AWS Cloud Practitioner — foundational cloud concepts, security, and AWS services
-- Salesforce AI Associate — foundational AI and responsible AI concepts
+- AWS Cloud Practitioner
+- Salesforce AI Associate
 - AICTE Virtual Internship in Data Engineering
 
-## About This Portfolio
+## 🤝 Let's Connect
 
-This repository contains my personal portfolio website, built with HTML, CSS, and vanilla JavaScript. It includes responsive layouts, project and skills sections, résumé links, and a contact form that prepares a message in the visitor’s email app.
-
-### Run locally
-
-Open `index.html` in a browser. No build tools or package installation are required.
-
-### Live site
-
-[View the portfolio](https://portifolio-jlkz.netlify.app/)
+- **Portfolio:** [portifolio-jlkz.netlify.app](https://portifolio-jlkz.netlify.app/)
+- **LinkedIn:** [Jonnala Yogendra](https://www.linkedin.com/in/yogendra-jonnala-22075428a/)
+- **Email:** [yogendrajonnala@gmail.com](mailto:yogendrajonnala@gmail.com)
 
 ---
 
-Thanks for visiting. I’m always glad to connect with people building useful things for the web.
+<div align="center">✨ Always learning, building, and growing as a developer. ✨</div>
